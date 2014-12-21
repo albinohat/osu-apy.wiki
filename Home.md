@@ -17,7 +17,7 @@ osu!apy is a Python wrapper for the [osu!api](https://github.com/peppy/osu-api/)
 
 osu!apy was written and tested using Python 2.7.8.
 
-## <a name"2"></a> 2. osu!apy Methods
+## <a name="2"></a> 2. osu!apy Methods
 
 osu!apy provides methods with the name scheme as [osu!api](https://github.com/peppy/osu-api/). Please see their [wiki](https://github.com/peppy/osu-api/wiki) for example responses.
 
