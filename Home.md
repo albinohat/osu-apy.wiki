@@ -26,7 +26,7 @@ osu!apy provides methods with the name scheme as [osu!api](https://github.com/pe
 Returns a JSON payload containing information about a beatmap set or beatmap.
 
 `key` - Your API key. **Required**  
-`since` - A MYSQL-formatted date which is the cut off for the time period in which to return data.  
+`since` - A MYSQL-formatted date which is the cut off for the returned data.  
 `set_id` - A beatmap set ID.  
 `beatmap_id` - A beatmap ID.  
 `user_id` - A user ID.
