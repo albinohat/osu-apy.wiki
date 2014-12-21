@@ -1,5 +1,3 @@
-Welcome to the osu!apy wiki!
-
 ## Table of Contents
 
 <ul type="none">
