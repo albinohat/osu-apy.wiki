@@ -42,7 +42,7 @@ Returns information about multiplayer match.
 
 Returns information about the top 50 scores of a specified beatmap.
 
-`key` - Your API key. **Required*  
+`key` - Your API key. **Required**  
 `beatmap_id` - A beatmap ID. **Required**  
 `user_id` - A user ID.  
 `mode` - The game mode for which to get info. (0 = osu!, 1 = Taiko, 2 = CtB, 3 = osu!mania, Default = 0)
