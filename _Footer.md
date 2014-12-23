@@ -1,0 +1,1 @@
+Questions or comments? Please feel free to bring them up in our [issue tracker](https://github.com/albinohat/osu-apy/issues)!
