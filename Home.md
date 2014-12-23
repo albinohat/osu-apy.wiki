@@ -81,7 +81,7 @@ This section contains definitions of commonly used terms as well as brief explan
 
 ### <a name="3.1"></a> 3.1. Definitions
 
-`API key` - An alpha-numeric string given to developers to authenticate their identities when using the osu! API. NEVER give this to anyone. When using this code or the API directly, avoid putting your API Key directly in your code. You can request an API key for your osu! account [here](https://osu.ppy.sh/p/api).  
+`API key` - An alpha-numeric string given to developers to authenticate their identities when using the osu! API. NEVER give this to anyone. When using this code or the [osu!api](https://github.com/peppy/osu-api/) directly, avoid putting your API Key directly in your code. You can request an API key for your osu! account [here](https://osu.ppy.sh/p/api).  
 `Beatmap set` - A collection of all the difficulties for a particular song.  
 `Beatmap` - A single difficulty within a Beatmap Set.  
 `MSGQL time format` - YYYY-MM-DD hh:mm:ss
