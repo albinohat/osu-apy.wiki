@@ -50,6 +50,7 @@ Returns information about the top 50 scores of a specified beatmap.
     get_user(key, user_id, mode, type, event_days)
 
 Returns a JSON payload containing information about a user.
+
 `key` - Your API key. **Required**  
 `user_id` - A user ID. **Required**  
 `mode` - The game mode for which to get info. (0 = osu!, 1 = Taiko, 2 = CtB, 3 = osu!mania, Default = 0)  
